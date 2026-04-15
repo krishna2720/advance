@@ -1,0 +1,12 @@
+🌳 FULL COMPARISON TABLE (WITH TIME COMPLEXITY)
+Data Structure	Build Time	Search Time	Space	Supports Prefix	Supports Substring	Notes
+Array / Brute Force	O(1)	O(N·L)	O(N·L)	❌	❌	Compare every word
+Hashing (unordered set)	O(N·L)	O(1) avg	O(N·L)	❌	❌	Fast lookup, no prefix
+Trie (Prefix Tree)	O(N·L)	O(L)	High O(26·nodes)	✔	❌	Best for prefix search
+Compressed Trie (Radix Tree)	O(N·L)	O(L)	O(N)	✔	❌	Memory optimized trie
+Suffix Trie	O(N²)	O(M)	O(N²)	✔	✔	Stores all suffixes (slow & large)
+Suffix Tree (Ukkonen)	O(N)	O(M)	O(N)	✔	✔	Fast but complex
+Suffix Array	O(N log N)	O(M log N)	O(N)	❌	✔	Most used in CP
+Suffix Array + LCP	O(N log N)	O(M log N)	O(N)	❌	✔	Advanced queries
+KMP Algorithm	O(M)	O(N + M)	O(M)	❌	✔	Pattern matching only
+Z Algorithm	O(N)	O(N)	O(N)	❌	✔	Simpler than KMP
